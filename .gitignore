@@ -1,0 +1,13 @@
+# Secrets
+Lume/Config.xcconfig
+Lume/GoogleService-Info.plist
+
+# Xcode
+xcuserdata/
+DerivedData/
+build/
+*.xcscmblueprint
+*.moved-aside
+
+# macOS
+.DS_Store
